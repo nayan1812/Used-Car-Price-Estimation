@@ -20,7 +20,6 @@ The objective of this project is to build a machine learning model that can esti
 - Google Colab
 - Pandas
 - NumPy
-- Matplotlib
 - Scikit-learn
 
 ---
